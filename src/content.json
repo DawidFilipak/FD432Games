@@ -5,7 +5,7 @@
   },
 
   "privacy": {
-    "updated": "2026-11-16",
+    "updated": "2026-11-27",
     "owner": "Dawid Filipak",
     "country": { "en": "Poland", "pl": "Polska" },
     "email": "fd432games@gmail.com",
@@ -40,6 +40,8 @@
       "details_btn": "Details",
       "details_aria": "More about {name}",
       "in_dev": "In development",
+      "soon": "Coming soon",
+      "soon_play": "Coming soon to Google Play",
       "studio_title": "About the studio",
       "studio_text": [
         "FD432Games is an independent game studio from Poland. We design, code and polish our games ourselves — from the first prototype to the store page.",
@@ -91,6 +93,8 @@
       "details_btn": "Szczegóły",
       "details_aria": "Więcej o grze {name}",
       "in_dev": "W produkcji",
+      "soon": "Wkrótce",
+      "soon_play": "Wkrótce w Google Play",
       "studio_title": "O studiu",
       "studio_text": [
         "FD432Games to niezależne studio gier z Polski. Gry projektujemy, programujemy i dopracowujemy sami — od pierwszego prototypu po stronę w sklepie.",
@@ -271,6 +275,78 @@
         "tags": ["Android", "Za darmo", "Offline", "Fizyka", "Logiczna"],
         "facts": [["Poziomy", "70 + bez końca"]],
         "shot_alts": ["Ogromne reakcje łańcuchowe", "Przebijaj balony, zrzucaj klocki", "Domino i huśtawki", "Wystrzel TNT w wieżę!", "Rozbijaj szkło i lód", "Zdobądź 3 gwiazdki na każdym poziomie", "Specjalne kule i ulepszenia", "Tryb bez końca i codzienne wyzwanie"]
+      }
+    },
+    {
+      "slug": "magnet-shift",
+      "status": "released",
+      "orientation": "portrait",
+      "theme": { "accent": "#38a8ff", "ink": "#04142a", "bg": "#1c2756", "bg2": "#080d22" },
+      "play_url": "https://play.google.com/store/apps/details?id=com.fd432games.magnetshift",
+      "package": "com.fd432games.magnetshift",
+      "privacy": {
+        "services": ["ads", "analytics", "crashlytics"],
+        "consent_path": { "en": "Settings → AD CHOICES (shown only to players in the EEA, the UK and Switzerland); Settings → PRIVACY POLICY opens this page", "pl": "Ustawienia → AD CHOICES (widoczne tylko dla graczy z EOG, Wielkiej Brytanii i Szwajcarii); Ustawienia → PRIVACY POLICY otwiera tę stronę" }
+      },
+      "cover": "magnet-shift-cover.webp",
+      "video": {
+        "src": "magnet-shift-trailer.mp4",
+        "poster": "magnet-shift-poster.webp",
+        "width": 720, "height": 1280
+      },
+      "shots": ["magnet-shift-1.webp", "magnet-shift-2.webp", "magnet-shift-3.webp", "magnet-shift-4.webp", "magnet-shift-5.webp", "magnet-shift-6.webp", "magnet-shift-7.webp"],
+      "shot_size": [720, 1280],
+      "en": {
+        "name": "Magnet Shift",
+        "full_name": "Magnet Shift: Polarity Puzzle",
+        "tagline": "Flip the poles, start a chain reaction and fill every target.",
+        "summary": "A calm logic puzzle about magnets: one tap flips a pole, and the push and pull passes from ball to ball. 100 puzzles in 5 worlds.",
+        "description": [
+          "Tap a magnet and its pole flips. Like poles push, opposites pull — and every ball that moves becomes a magnet itself. One tap can set off a whole chain reaction.",
+          "Magnet Shift is a calm logic puzzle game about predicting that chain. Get every ball onto its target in as few taps as possible and earn three stars. Levels are short, so it's perfect for a quick break — and it works offline. Can you solve every level in par?"
+        ],
+        "features": [
+          ["100 levels, 5 worlds", "Hand-checked puzzles: Poles & Chains, Chain Reaction, Forge, Inversion and Core."],
+          ["Chain reactions", "Every ball that moves becomes a magnet and pushes or pulls the next one."],
+          ["New mechanics", "Iron that joins the field, crates that block it and ± tiles that flip a ball's colour."],
+          ["Plates, gates and pairs", "Coloured targets, pressure plates and gates, linked magnets that turn together."],
+          ["Never stuck", "Undo and restart at any time, and a hint that always shows a correct next move."],
+          ["Three stars", "Solve a level in par for the full three stars."]
+        ],
+        "steps": [
+          ["Tap", "Tap a magnet to flip its pole: N becomes S and back."],
+          ["Watch", "Like poles push, opposites pull — and the chain passes from ball to ball."],
+          ["Fill the targets", "Get every ball onto its target, in par for three stars."]
+        ],
+        "tags": ["Android", "Free", "Offline", "Puzzle", "Logic"],
+        "facts": [["Levels", "100"]],
+        "shot_alts": ["One tap, a whole chain reaction", "5 worlds, 100 levels", "Iron joins the magnetic field", "± tiles flip a ball's colour", "Pressure plates and gates", "Linked magnets turn together", "Iron takes the pole it touches"]
+      },
+      "pl": {
+        "name": "Magnet Shift",
+        "full_name": "Magnet Shift: łamigłówka magnesów",
+        "tagline": "Odwracaj bieguny, wywołaj reakcję łańcuchową i zajmij każde pole.",
+        "summary": "Spokojna łamigłówka o magnesach: jedno dotknięcie odwraca biegun, a przyciąganie i odpychanie przechodzi z kulki na kulkę. 100 zagadek w 5 światach.",
+        "description": [
+          "Dotknij magnesu, a jego biegun się odwróci. Jednakowe bieguny się odpychają, przeciwne przyciągają — a każda poruszona kulka sama staje się magnesem. Jeden ruch może wywołać całą reakcję łańcuchową.",
+          "Magnet Shift to spokojna gra logiczna o przewidywaniu tej reakcji. Doprowadź wszystkie kulki na pola docelowe w jak najmniejszej liczbie ruchów i zdobądź trzy gwiazdki. Poziomy są krótkie, więc idealnie pasują na chwilę przerwy — a gra działa offline. Rozwiążesz każdy poziom w limicie ruchów?"
+        ],
+        "features": [
+          ["100 poziomów, 5 światów", "Sprawdzone zagadki: Poles & Chains, Chain Reaction, Forge, Inversion i Core."],
+          ["Reakcje łańcuchowe", "Każda poruszona kulka staje się magnesem i pcha albo przyciąga następną."],
+          ["Nowe mechaniki", "Żelazo, które przedłuża pole, skrzynki, które je blokują, i pola ± zmieniające kolor kulki."],
+          ["Płyty, bramki i pary", "Kolorowe cele, płyty i bramki, sprzężone magnesy obracające się razem."],
+          ["Nigdy nie utkniesz", "Cofnij i zacznij od nowa w każdej chwili, a podpowiedź zawsze wskaże dobry ruch."],
+          ["Trzy gwiazdki", "Rozwiąż poziom w limicie ruchów, by zdobyć trzy gwiazdki."]
+        ],
+        "steps": [
+          ["Dotknij", "Dotknij magnesu, by odwrócić biegun: N zmienia się w S i z powrotem."],
+          ["Obserwuj", "Jednakowe bieguny się odpychają, przeciwne przyciągają — a reakcja przechodzi z kulki na kulkę."],
+          ["Zajmij pola", "Doprowadź każdą kulkę na pole docelowe, w limicie ruchów po trzy gwiazdki."]
+        ],
+        "tags": ["Android", "Za darmo", "Offline", "Logiczna", "Łamigłówka"],
+        "facts": [["Poziomy", "100"]],
+        "shot_alts": ["Jeden ruch, cała reakcja łańcuchowa", "5 światów, 100 poziomów", "Żelazo przedłuża pole magnetyczne", "Pola ± zmieniają kolor kulki", "Płyty i bramki", "Sprzężone magnesy obracają się razem", "Żelazo przejmuje biegun, którego dotyka"]
       }
     },
     {

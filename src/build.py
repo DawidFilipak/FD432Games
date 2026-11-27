@@ -8,7 +8,7 @@ Reads src/content.json and writes plain HTML pages into the repository root
 
 Output:
   index.html, pl/index.html                       home (EN / PL)
-  <slug>/index.html, pl/<slug>/index.html         game pages (released games)
+  <slug>/index.html, pl/<slug>/index.html         game pages (status "released" or "soon")
   cannon-shoot-block-down-2/ ...                  redirects from old WordPress URLs
   404.html, sitemap.xml, robots.txt
 """
@@ -221,6 +221,13 @@ def play_url(g, lang):
     return f"{g['play_url']}&hl={lang}"
 
 
+def play_btn(g, lang, label):
+    """Google Play button; games with status "soon" (page live, store listing not yet) get a plain label."""
+    if g["status"] == "soon":
+        return f'<span class="btn btn-ghost">{UI[lang]["soon_play"]}</span>'
+    return f'<a class="btn btn-game" href="{play_url(g, lang)}" target="_blank" rel="noopener">{PLAY_ICON}{label}</a>'
+
+
 # ---------------------------------------------------------------- home
 
 def game_media(g, lang, p, href=None):
@@ -235,7 +242,8 @@ def game_media(g, lang, p, href=None):
         inner = f'<div class="phones">{phones}</div>'
     else:
         inner = f'<img src="{img_path(p, shots_for(g, lang)[0])}" alt="{esc(c["name"])}" loading="lazy" width="1600" height="760">'
-    badge = f'<span class="badge">{UI[lang]["in_dev"]}</span>' if g["status"] == "dev" else ""
+    label = {"dev": UI[lang]["in_dev"], "soon": UI[lang]["soon"]}.get(g["status"])
+    badge = f'<span class="badge">{label}</span>' if label else ""
     if href:
         return f'<a class="game-media {g["orientation"]}" href="{href}" tabindex="-1" aria-hidden="true">{badge}{inner}</a>'
     return f'<div class="game-media {g["orientation"]}">{badge}{inner}</div>'
@@ -260,7 +268,7 @@ def game_card(g, lang, p):
     <h3><a href="{href}">{esc(c['name'])}</a></h3>
     <p>{esc(c['summary'])}</p>
     <div class="actions">
-      <a class="btn btn-game" href="{play_url(g, lang)}" target="_blank" rel="noopener">{PLAY_ICON}{t['play_short']}</a>
+      {play_btn(g, lang, t['play_short'])}
       <a class="btn btn-ghost" href="{href}" aria-label="{esc(t['details_aria'].format(name=c['name']))}">{t['details_btn']}{ARROW}</a>
     </div>
   </div>
@@ -418,7 +426,7 @@ def game_page(g, lang):
         <p class="lead">{esc(c['tagline'])}</p>
         <ul class="tags">{tags}</ul>
         <div class="actions">
-          <a class="btn btn-game" href="{play_url(g, lang)}" target="_blank" rel="noopener">{PLAY_ICON}{t['play_btn']}</a>
+          {play_btn(g, lang, t['play_btn'])}
           <a class="btn btn-ghost" href="#screens">{t['screens_title']}</a>
         </div>
         <dl class="facts">
