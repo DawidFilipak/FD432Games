@@ -5,7 +5,7 @@
   },
 
   "privacy": {
-    "updated": "2026-11-27",
+    "updated": "2026-12-03",
     "owner": "Dawid Filipak",
     "country": { "en": "Poland", "pl": "Polska" },
     "email": "fd432games@gmail.com",
@@ -347,6 +347,65 @@
         "tags": ["Android", "Za darmo", "Offline", "Logiczna", "Łamigłówka"],
         "facts": [["Poziomy", "100"]],
         "shot_alts": ["Jeden ruch, cała reakcja łańcuchowa", "5 światów, 100 poziomów", "Żelazo przedłuża pole magnetyczne", "Pola ± zmieniają kolor kulki", "Płyty i bramki", "Sprzężone magnesy obracają się razem", "Żelazo przejmuje biegun, którego dotyka"]
+      }
+    },
+    {
+      "slug": "squishguard",
+      "status": "dev",
+      "orientation": "portrait",
+      "theme": {
+        "accent": "#ffd43b",
+        "ink": "#2a1a04",
+        "bg": "#2f5a24",
+        "bg2": "#142a10"
+      },
+      "play_url": "",
+      "package": "com.fd432games.squishguard",
+      "privacy": {
+        "services": [
+          "ads",
+          "analytics",
+          "crashlytics"
+        ],
+        "consent_path": {
+          "en": "Map → Settings (gear) → PRIVACY: Google's consent form for players in the EEA, the UK and Switzerland, otherwise this page",
+          "pl": "Mapa → Ustawienia (koło zębate) → PRYWATNOŚĆ: formularz zgody Google dla graczy z EOG, Wielkiej Brytanii i Szwajcarii, w pozostałych krajach ta strona"
+        }
+      },
+      "cover": "squishguard-cover.webp",
+      "shots": [
+        "squishguard-1.webp",
+        "squishguard-2.webp",
+        "squishguard-3.webp",
+        "squishguard-4.webp"
+      ],
+      "shot_size": [
+        720,
+        1280
+      ],
+      "en": {
+        "name": "Squishguard",
+        "full_name": "Squishguard: Merge Defense",
+        "tagline": "Merge cute guardians, power them up and stop the monster waves!",
+        "summary": "A merge tower-defense game: summon squishy guardians, merge pairs into stronger ones and hold the forest road against waves of monsters and bosses. 30 levels in two worlds.",
+        "shot_alts": [
+          "World map with 30 levels",
+          "Guardian upgrades",
+          "Power cards during a battle",
+          "Daily chest"
+        ]
+      },
+      "pl": {
+        "name": "Squishguard",
+        "full_name": "Squishguard: Obrona łączenia",
+        "tagline": "Łącz urocze stwory, ulepszaj je i zatrzymaj fale potworów!",
+        "summary": "Obrona wieży z łączeniem: przywołuj strażników, łącz pary w silniejsze stwory i broń leśnej drogi przed falami potworów i bossami. 30 poziomów w dwóch światach.",
+        "shot_alts": [
+          "Mapa świata z 30 poziomami",
+          "Ulepszenia strażników",
+          "Karty mocy w trakcie walki",
+          "Codzienna skrzynia"
+        ]
       }
     },
     {

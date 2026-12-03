@@ -521,7 +521,8 @@ def privacy_page(lang):
             for s in services
         )
         name = esc(c.get("full_name", c["name"]))
-        rows.append(f'<tr><th scope="row"><a href="{home}{g["slug"]}/">{name}</a>'
+        link = name if g["status"] == "dev" else f'<a href="{home}{g["slug"]}/">{name}</a>'
+        rows.append(f'<tr><th scope="row">{link}'
                     f'<small>{esc(g.get("package", ""))}</small></th>{cells}</tr>')
     table = (f'<div class="table-wrap"><table class="legal-table games-table">'
              f'<thead><tr><th scope="col">{t["col_game"]}</th>{head_cells}</tr></thead>'
