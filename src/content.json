@@ -351,7 +351,7 @@
     },
     {
       "slug": "squishguard",
-      "status": "dev",
+      "status": "released",
       "orientation": "portrait",
       "theme": {
         "accent": "#ffd43b",
@@ -359,7 +359,7 @@
         "bg": "#2f5a24",
         "bg2": "#142a10"
       },
-      "play_url": "",
+      "play_url": "https://play.google.com/store/apps/details?id=com.fd432games.squishguard",
       "package": "com.fd432games.squishguard",
       "privacy": {
         "services": [
