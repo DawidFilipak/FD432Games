@@ -388,6 +388,25 @@
         "full_name": "Squishguard: Merge Defense",
         "tagline": "Merge cute guardians, power them up and stop the monster waves!",
         "summary": "A merge tower-defense game: summon squishy guardians, merge pairs into stronger ones and hold the forest road against waves of monsters and bosses. 30 levels in two worlds.",
+        "description": [
+          "Monsters are marching down the forest road, and only your squishy guardians stand in their way. Summon a random guardian onto the field, put two of the same kind together and merge them into a stronger one with more stars.",
+          "Squishguard is a merge tower-defense game with short, tactical battles. Every level-up lets you pick a power card, upgrades between levels make your guardians stronger for good, and a daily chest keeps the rewards coming. Can you hold the road through all 30 levels?"
+        ],
+        "features": [
+          ["30 levels, two worlds", "A forest map full of levels, with new monsters and bosses along the way."],
+          ["Merge guardians", "Combine two identical guardians into one stronger, higher-star guardian."],
+          ["Power cards", "On every level-up choose one of three powers: common, rare or epic."],
+          ["Permanent upgrades", "Spend gems between battles to upgrade each guardian up to level 10."],
+          ["New guardians", "Unlock new guardians as you progress and fill the bestiary."],
+          ["Daily chest", "Come back every day for free rewards."]
+        ],
+        "steps": [
+          ["Summon", "Tap to place a random guardian on the field."],
+          ["Merge", "Drag two identical guardians together to make a stronger one."],
+          ["Defend", "Stop every wave before the monsters reach the end of the road."]
+        ],
+        "tags": ["Android", "Free", "Tower defense", "Merge", "Strategy"],
+        "facts": [["Levels", "30"]],
         "shot_alts": [
           "World map with 30 levels",
           "Guardian upgrades",
@@ -400,6 +419,25 @@
         "full_name": "Squishguard: Obrona łączenia",
         "tagline": "Łącz urocze stwory, ulepszaj je i zatrzymaj fale potworów!",
         "summary": "Obrona wieży z łączeniem: przywołuj strażników, łącz pary w silniejsze stwory i broń leśnej drogi przed falami potworów i bossami. 30 poziomów w dwóch światach.",
+        "description": [
+          "Potwory maszerują leśną drogą, a zatrzymać mogą je tylko twoi puchaci strażnicy. Przywołuj na pole losowych strażników, łącz dwóch jednakowych w jednego silniejszego, z większą liczbą gwiazdek.",
+          "Squishguard to obrona wieży z łączeniem i krótkimi, taktycznymi bitwami. Przy każdym awansie wybierasz kartę mocy, ulepszenia między poziomami trwale wzmacniają strażników, a codzienna skrzynia zapewnia nagrody. Obronisz drogę przez wszystkie 30 poziomów?"
+        ],
+        "features": [
+          ["30 poziomów, dwa światy", "Leśna mapa pełna poziomów, z nowymi potworami i bossami po drodze."],
+          ["Łączenie strażników", "Połącz dwóch jednakowych strażników w jednego silniejszego."],
+          ["Karty mocy", "Przy każdym awansie wybierz jedną z trzech mocy: zwykłą, rzadką albo epicką."],
+          ["Stałe ulepszenia", "Między bitwami wydawaj kryształy i ulepszaj każdego strażnika do poziomu 10."],
+          ["Nowi strażnicy", "Odblokowuj kolejnych strażników i uzupełniaj bestiariusz."],
+          ["Codzienna skrzynia", "Wracaj codziennie po darmowe nagrody."]
+        ],
+        "steps": [
+          ["Przywołaj", "Dotknij, by postawić na polu losowego strażnika."],
+          ["Łącz", "Przeciągnij dwóch jednakowych strażników na siebie, by powstał silniejszy."],
+          ["Broń", "Zatrzymaj każdą falę, zanim potwory dojdą do końca drogi."]
+        ],
+        "tags": ["Android", "Za darmo", "Tower defense", "Łączenie", "Strategia"],
+        "facts": [["Poziomy", "30"]],
         "shot_alts": [
           "Mapa świata z 30 poziomami",
           "Ulepszenia strażników",
